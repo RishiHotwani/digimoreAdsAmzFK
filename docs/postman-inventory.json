@@ -1,0 +1,1553 @@
+{
+  "collectionName": "Amazon Ads API",
+  "requestCount": 244,
+  "requests": [
+    {
+      "group": "Auth",
+      "name": "Auth grant login",
+      "method": "GET",
+      "url": "{{auth_grant_url}}?scope={{permission_scope}}&response_type=code&client_id={{client_id}}&state=State&redirect_uri={{redirect_uri}}"
+    },
+    {
+      "group": "Auth",
+      "name": "Access token from auth grant code",
+      "method": "POST",
+      "url": "{{token_url}}"
+    },
+    {
+      "group": "Auth",
+      "name": "Access token from refresh token",
+      "method": "POST",
+      "url": "{{token_url}}"
+    },
+    {
+      "group": "Accounts",
+      "name": "Profiles",
+      "method": "GET",
+      "url": "{{api_url}}/v2/profiles"
+    },
+    {
+      "group": "Accounts",
+      "name": "Manager accounts",
+      "method": "GET",
+      "url": "{{api_url}}/managerAccounts"
+    },
+    {
+      "group": "First call",
+      "name": "List SB campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/campaigns/list"
+    },
+    {
+      "group": "First call",
+      "name": "List SD campaigns",
+      "method": "GET",
+      "url": "{{api_url}}/sd/campaigns"
+    },
+    {
+      "group": "First call",
+      "name": "List SP campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/list"
+    },
+    {
+      "group": "Reporting / DSP report",
+      "name": "Request DSP report",
+      "method": "POST",
+      "url": "{{api_url}}/accounts/{{dspAccountId}}/dsp/reports"
+    },
+    {
+      "group": "Reporting / DSP report",
+      "name": "DSP report status",
+      "method": "GET",
+      "url": "{{api_url}}/accounts/{{dspAccountId}}/dsp/reports/:reportId"
+    },
+    {
+      "group": "Reporting / Sponsored ads V3",
+      "name": "Create report",
+      "method": "POST",
+      "url": "{{api_url}}/reporting/reports"
+    },
+    {
+      "group": "Reporting / Sponsored ads V3",
+      "name": "Report status",
+      "method": "GET",
+      "url": "{{api_url}}/reporting/reports/:reportId"
+    },
+    {
+      "group": "Reporting / Sponsored ads V2",
+      "name": "Request SB report",
+      "method": "POST",
+      "url": "{{api_url}}/v2/hsa/:recordType/report"
+    },
+    {
+      "group": "Reporting / Sponsored ads V2",
+      "name": "Request SD report",
+      "method": "POST",
+      "url": "{{api_url}}/v2/sd/:recordType/report"
+    },
+    {
+      "group": "Reporting / Sponsored ads V2",
+      "name": "Report status",
+      "method": "GET",
+      "url": "{{api_url}}/v2/reports/:reportId"
+    },
+    {
+      "group": "Reporting / Sponsored ads V2",
+      "name": "Download report",
+      "method": "GET",
+      "url": "{{api_url}}/v2/reports/:reportId/download"
+    },
+    {
+      "group": "Snapshots / Sponsored Products",
+      "name": "Request SP snapshot",
+      "method": "POST",
+      "url": "{{api_url}}/v2/sp/:recordType/snapshot"
+    },
+    {
+      "group": "Snapshots / Sponsored Products",
+      "name": "SP snapshot status",
+      "method": "GET",
+      "url": "{{api_url}}/v2/sp/snapshots/:snapshotId"
+    },
+    {
+      "group": "Snapshots / Sponsored Products",
+      "name": "Download SP snapshot",
+      "method": "GET",
+      "url": "{{api_url}}/v2/sp/snapshots/:snapshotId/download"
+    },
+    {
+      "group": "Snapshots / Sponsored Display",
+      "name": "Request SD snapshot",
+      "method": "POST",
+      "url": "{{api_url}}/sd/:recordType/snapshot"
+    },
+    {
+      "group": "Snapshots / Sponsored Display",
+      "name": "SD snapshot status",
+      "method": "GET",
+      "url": "{{api_url}}/sd/snapshots/:snapshotId"
+    },
+    {
+      "group": "Snapshots / Sponsored Display",
+      "name": "Download SD snapshot",
+      "method": "GET",
+      "url": "{{api_url}}/sd/snapshots/:snapshotId/download"
+    },
+    {
+      "group": "Snapshots / Sponsored Brands",
+      "name": "Request SB snapshot",
+      "method": "POST",
+      "url": "{{api_url}}/v2/hsa/:recordType/snapshot"
+    },
+    {
+      "group": "Snapshots / Sponsored Brands",
+      "name": "SB snapshot status",
+      "method": "GET",
+      "url": "{{api_url}}/v2/hsa/snapshots/:snapshotId"
+    },
+    {
+      "group": "Snapshots / Sponsored Brands",
+      "name": "Download SB snapshot",
+      "method": "GET",
+      "url": "{{api_url}}/v2/hsa/snapshots/:snapshotId/download"
+    },
+    {
+      "group": "Test accounts",
+      "name": "Create test account",
+      "method": "POST",
+      "url": "{{api_url}}/testAccounts"
+    },
+    {
+      "group": "Test accounts",
+      "name": "Check account creation status",
+      "method": "GET",
+      "url": "{{api_url}}/testAccounts"
+    },
+    {
+      "group": "Amazon Marketing Stream",
+      "name": "Create Stream subscription",
+      "method": "POST",
+      "url": "{{api_url}}/streams/subscriptions"
+    },
+    {
+      "group": "Amazon Marketing Stream",
+      "name": "List Stream subscriptions",
+      "method": "GET",
+      "url": "{{api_url}}/streams/subscriptions"
+    },
+    {
+      "group": "Amazon Marketing Stream",
+      "name": "Get Stream subscription by ID",
+      "method": "GET",
+      "url": "{{api_url}}/streams/subscriptions/:subscriptionId"
+    },
+    {
+      "group": "Amazon Marketing Stream",
+      "name": "Update Stream subscription",
+      "method": "PUT",
+      "url": "{{api_url}}/streams/subscriptions/:subscriptionId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Accounts",
+      "name": "List all AMC accounts",
+      "method": "GET",
+      "url": "{{api_url}}/amc/accounts"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Create an instance",
+      "method": "POST",
+      "url": "{{api_url}}/amc/instances"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "List all instances",
+      "method": "GET",
+      "url": "{{api_url}}/amc/instances?nextToken="
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "List information about the requested instance",
+      "method": "GET",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Update instance details",
+      "method": "PUT",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Update AWS account metadata in the requested instance",
+      "method": "POST",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}/updateCustomerAwsAccount"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "List advertisers in instance",
+      "method": "GET",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}/advertisers"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Create advertiser update",
+      "method": "POST",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}/advertisers/updates"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Get advertiser update",
+      "method": "GET",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}/advertisers/updates/"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Gets advertiser information about the requested AMC instance",
+      "method": "GET",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}/advertisers"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Administration / Instances",
+      "name": "Delete AMC instance",
+      "method": "DELETE",
+      "url": "{{api_url}}/amc/instances/{{instanceId}}"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflows",
+      "name": "Create a workflow",
+      "method": "POST",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflows"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflows",
+      "name": "Create a workflow with custom parameters",
+      "method": "POST",
+      "url": "{{api_url}}/amc/reporting/:instanceId/workflows"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflows",
+      "name": "List all workflows in a specific instance",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflows?nextToken=&limit="
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflows",
+      "name": "Get the requested workflow",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflows/:workflowId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflows",
+      "name": "Update the requested workflow",
+      "method": "PUT",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflows/:workflowId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflows",
+      "name": "Delete the requested workflow",
+      "method": "DELETE",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflows/:workflowId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Schedules",
+      "name": "Create a new schedule",
+      "method": "POST",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/schedules"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Schedules",
+      "name": "List all schedules",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/schedules"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Schedules",
+      "name": "Gets the requested schedule",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/schedules/:scheduleId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Schedules",
+      "name": "Updates the requested schedule",
+      "method": "PUT",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/schedules/:scheduleId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Schedules",
+      "name": "Deletes the requested schedule",
+      "method": "DELETE",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/schedules/:scheduleId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflow executions",
+      "name": "Creates a new workflow execution",
+      "method": "POST",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflowExecutions"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflow executions",
+      "name": "Returns a list of workflow executions",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflowExecutions?minCreationTime=&maxCreationTime=&timeZone=&workflowId=my-first-workflow&includeWorkflow=false"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflow executions",
+      "name": "Gets status information about the requested workflow execution.",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflowExecutions/:workflowExecutionId?includeWorkflow=false"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflow executions",
+      "name": "Updates the requested workflow execution.",
+      "method": "PUT",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflowExecutions/:workflowExecutionId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / Reporting / Workflow executions",
+      "name": "Retrieves pre-signed url for downloading workflow execution results from S3",
+      "method": "GET",
+      "url": "{{api_url}}/amc/reporting/{{instanceId}}/workflowExecutions/:workflowExecutionId/downloadUrls"
+    },
+    {
+      "group": "Amazon Marketing Cloud / AMC Audiences / Rule-based audiences",
+      "name": "Creates query based audience execution metadata information",
+      "method": "POST",
+      "url": "{{api_url}}/amc/audiences/query"
+    },
+    {
+      "group": "Amazon Marketing Cloud / AMC Audiences / Rule-based audiences",
+      "name": "Get all query based audiences execution metadata.",
+      "method": "GET",
+      "url": "{{api_url}}/amc/audiences/query?maxResults=100&nextToken="
+    },
+    {
+      "group": "Amazon Marketing Cloud / AMC Audiences / Rule-based audiences",
+      "name": "Get query based audience execution metadata for a given audienceExecutionId.",
+      "method": "GET",
+      "url": "{{api_url}}/amc/audiences/query/:audienceExecutionId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / AMC Audiences / Rule-based audiences",
+      "name": "Update query based audience execution metadata for a given audienceExecutionId.",
+      "method": "PUT",
+      "url": "{{api_url}}/amc/audiences/query/:audienceExecutionId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / AMC Audiences / Rule-based audiences",
+      "name": "Delete query based audience execution metadata for a given audienceExecutionId.",
+      "method": "DELETE",
+      "url": "{{api_url}}/amc/audiences/query/:audienceExecutionId"
+    },
+    {
+      "group": "Amazon Marketing Cloud / AMC Audiences / Lookalike audiences",
+      "name": "Creates lookalike audience execution metadata information.",
+      "method": "POST",
+      "url": "{{api_url}}/amc/audiences/lookalike"
+    },
+    {
+      "group": "Sponsored Products / Campaigns",
+      "name": "List campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/list"
+    },
+    {
+      "group": "Sponsored Products / Campaigns",
+      "name": "Create campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns"
+    },
+    {
+      "group": "Sponsored Products / Campaigns",
+      "name": "Delete campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/delete"
+    },
+    {
+      "group": "Sponsored Products / Campaigns",
+      "name": "Update campaigns",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/campaigns"
+    },
+    {
+      "group": "Sponsored Products / Ad groups",
+      "name": "Create ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sp/adGroups"
+    },
+    {
+      "group": "Sponsored Products / Ad groups",
+      "name": "Delete ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sp/adGroups/delete"
+    },
+    {
+      "group": "Sponsored Products / Ad groups",
+      "name": "List ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sp/adGroups/list"
+    },
+    {
+      "group": "Sponsored Products / Ad groups",
+      "name": "Update ad groups",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/adGroups"
+    },
+    {
+      "group": "Sponsored Products / Product ads",
+      "name": "List product ads",
+      "method": "POST",
+      "url": "{{api_url}}/sp/productAds/list"
+    },
+    {
+      "group": "Sponsored Products / Product ads",
+      "name": "Create product ads",
+      "method": "POST",
+      "url": "{{api_url}}/sp/productAds"
+    },
+    {
+      "group": "Sponsored Products / Product ads",
+      "name": "Update product ad",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/productAds"
+    },
+    {
+      "group": "Sponsored Products / Product ads",
+      "name": "Delete product ads",
+      "method": "POST",
+      "url": "{{api_url}}/sp/productAds/delete"
+    },
+    {
+      "group": "Sponsored Products / Product targeting",
+      "name": "List targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets/list"
+    },
+    {
+      "group": "Sponsored Products / Product targeting",
+      "name": "Create targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets"
+    },
+    {
+      "group": "Sponsored Products / Product targeting",
+      "name": "Update targets",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/targets"
+    },
+    {
+      "group": "Sponsored Products / Product targeting",
+      "name": "Delete targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets/delete"
+    },
+    {
+      "group": "Sponsored Products / Product targeting",
+      "name": "Product recommendatios",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets/products/recommendations"
+    },
+    {
+      "group": "Sponsored Products / Product targeting",
+      "name": "Category recommendations",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets/categories/recommendations"
+    },
+    {
+      "group": "Sponsored Products / Keywords",
+      "name": "Create Keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/keywords"
+    },
+    {
+      "group": "Sponsored Products / Keywords",
+      "name": "List keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/keywords/list"
+    },
+    {
+      "group": "Sponsored Products / Keywords",
+      "name": "Update keywords",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/keywords"
+    },
+    {
+      "group": "Sponsored Products / Keywords",
+      "name": "Delete keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/keywords/delete"
+    },
+    {
+      "group": "Sponsored Products / Keywords",
+      "name": "Keyword Recommendation for existing adGroup",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets/keywords/recommendations"
+    },
+    {
+      "group": "Sponsored Products / Theme-based bid recommendations",
+      "name": "Get recommendations",
+      "method": "POST",
+      "url": "{{api_url}}/sp/targets/bid/recommendations"
+    },
+    {
+      "group": "Sponsored Products / Negative keywords",
+      "name": "Create negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/negativeKeywords"
+    },
+    {
+      "group": "Sponsored Products / Negative keywords",
+      "name": "Update negative keywords",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/negativeKeywords"
+    },
+    {
+      "group": "Sponsored Products / Negative keywords",
+      "name": "Delete negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/negativeKeywords/delete"
+    },
+    {
+      "group": "Sponsored Products / Negative keywords",
+      "name": "List negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/negativeKeywords/list"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative keywords",
+      "name": "Create campaign negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaignNegativeKeywords"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative keywords",
+      "name": "Update campaign negative keywords",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/campaignNegativeKeywords"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative keywords",
+      "name": "Delete campaign negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaignNegativeKeywords/delete"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative keywords",
+      "name": "List campaign negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaignNegativeKeywords/list"
+    },
+    {
+      "group": "Sponsored Products / Negative targets",
+      "name": "Create negative targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/negativeTargets"
+    },
+    {
+      "group": "Sponsored Products / Negative targets",
+      "name": "List negative targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/negativeTargets/list"
+    },
+    {
+      "group": "Sponsored Products / Negative targets",
+      "name": "Update negative targets",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/negativeTargets"
+    },
+    {
+      "group": "Sponsored Products / Negative targets",
+      "name": "Delete negative targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/negativeTargets/delete"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative targets",
+      "name": "Create campaign negative targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaignNegativeTargets"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative targets",
+      "name": "List campaign negative target",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaignNegativeTargets/list"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative targets",
+      "name": "Update campaign negative targets",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/campaignNegativeTargets"
+    },
+    {
+      "group": "Sponsored Products / Campaign negative targets",
+      "name": "Delete campaign negative targets",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaignNegativeTargets/delete"
+    },
+    {
+      "group": "Sponsored Products / Budget recommendations and missed opportunities",
+      "name": "Get budget recommendations and missed opportunities",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/budgetRecommendations"
+    },
+    {
+      "group": "Sponsored Products / Budget rules",
+      "name": "Create budget rules",
+      "method": "POST",
+      "url": "{{api_url}}/sp/budgetRules"
+    },
+    {
+      "group": "Sponsored Products / Budget rules",
+      "name": "Associate rule to campaign",
+      "method": "POST",
+      "url": "{{api_url}}/sb/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Sponsored Products / Budget rules",
+      "name": "Get recommended events",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/budgetRules/recommendations"
+    },
+    {
+      "group": "Sponsored Products / Budget rules",
+      "name": "Get budget rules",
+      "method": "GET",
+      "url": "{{api_url}}/sp/budgetRules?pageSize=10"
+    },
+    {
+      "group": "Sponsored Products / Budget rules",
+      "name": "Get budget rules by campaign",
+      "method": "GET",
+      "url": "{{api_url}}/sp/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Sponsored Products / Budget rules",
+      "name": "Get budget history",
+      "method": "GET",
+      "url": "{{api_url}}/sp/campaigns/:campaignId/budgetRules/budgetHistory?pageSize=10&startDate=20221018&endDate=20221018"
+    },
+    {
+      "group": "Sponsored Brands / Campaigns",
+      "name": "Create campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/campaigns"
+    },
+    {
+      "group": "Sponsored Brands / Campaigns",
+      "name": "List campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/campaigns/list"
+    },
+    {
+      "group": "Sponsored Brands / Campaigns",
+      "name": "Update campaign",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/v4/campaigns"
+    },
+    {
+      "group": "Sponsored Brands / Campaigns",
+      "name": "Delete campaign",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/campaigns/delete"
+    },
+    {
+      "group": "Sponsored Brands / Ad groups",
+      "name": "Create ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/adGroups"
+    },
+    {
+      "group": "Sponsored Brands / Ad groups",
+      "name": "List ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/adGroups/list"
+    },
+    {
+      "group": "Sponsored Brands / Ad groups",
+      "name": "List ad groups Copy",
+      "method": "GET",
+      "url": "{{api_url}}/sb/adGroups"
+    },
+    {
+      "group": "Sponsored Brands / Ad groups",
+      "name": "Update ad groups",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/beta/adGroups"
+    },
+    {
+      "group": "Sponsored Brands / Ad groups",
+      "name": "Delete ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sb/beta/adGroups/delete"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Create product collection ad",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/productCollection"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Create product collection extended",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/productCollectionExtended"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Create video ad",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/video"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Create brand video ad",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/brandVideo"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Create store spotlight ad",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/storeSpotlight"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "List ads",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/list"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Update ads",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/v4/ads"
+    },
+    {
+      "group": "Sponsored Brands / Ads",
+      "name": "Delete ads",
+      "method": "POST",
+      "url": "{{api_url}}/sb/v4/ads/delete"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Recommendations",
+      "name": "Get product recommendations",
+      "method": "POST",
+      "url": "{{api_url}}/sb/recommendations/targets/product/list"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Recommendations",
+      "name": "Get keyword recommendations",
+      "method": "POST",
+      "url": "{{api_url}}/sb/recommendations/keyword"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Recommendations",
+      "name": "Recommended categories for targeting",
+      "method": "POST",
+      "url": "{{api_url}}/sb/recommendations/targets/category"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Recommendations",
+      "name": "Get bid recommendations for targets",
+      "method": "POST",
+      "url": "{{api_url}}/sb/recommendations/bids"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Theme targeting",
+      "name": "Create theme targeting",
+      "method": "POST",
+      "url": "{{api_url}}/sb/themes"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Theme targeting",
+      "name": "Update theme targets",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/themes"
+    },
+    {
+      "group": "Sponsored Brands / Targeting / Theme targeting",
+      "name": "List themes",
+      "method": "POST",
+      "url": "{{api_url}}/sb/themes/list"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Create keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sb/keywords"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Update keyword",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/keywords"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Get keyword",
+      "method": "GET",
+      "url": "{{api_url}}/sb/keywords/{{keywordId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Delete keyword",
+      "method": "DELETE",
+      "url": "{{api_url}}/sb/keywords/{{keywordId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Create negative keywords",
+      "method": "POST",
+      "url": "{{api_url}}/sb/negativeKeywords"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Update negative keyword",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/negativeKeywords"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Get negative keyword",
+      "method": "GET",
+      "url": "{{api_url}}/sb/negativeKeywords/{{negativeKeywordId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Delete negative keyword",
+      "method": "DELETE",
+      "url": "{{api_url}}/sb/negativeKeywords/{{negativeKeywordId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Create product targets",
+      "method": "POST",
+      "url": "{{api_url}}/sb/targets"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Update a product target",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/targets"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Get product target",
+      "method": "GET",
+      "url": "{{api_url}}/sb/targets/{{targetId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Delete product target",
+      "method": "DELETE",
+      "url": "{{api_url}}/sb/targets/{{targetId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Create negative product target",
+      "method": "POST",
+      "url": "{{api_url}}/sb/negativeTargets"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Update negative product target",
+      "method": "PUT",
+      "url": "{{api_url}}/sb/negativeTargets"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Get negative product target",
+      "method": "GET",
+      "url": "{{api_url}}/sb/negativeTargets/{{negativeTargetId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Delete negative product target",
+      "method": "DELETE",
+      "url": "{{api_url}}/sb/negativeTargets/{{negativeTargetId}}"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Get all categories",
+      "method": "GET",
+      "url": "{{api_url}}/sb/targets/categories?supplySource=AMAZON"
+    },
+    {
+      "group": "Sponsored Brands / Targeting",
+      "name": "Get category refinements",
+      "method": "GET",
+      "url": "{{api_url}}/sb/targets/categories/{{categoryRefinementId}}/refinements"
+    },
+    {
+      "group": "Sponsored Brands / Ad creatives",
+      "name": "Store spotlight",
+      "method": "POST",
+      "url": "{{api_url}}/sb/ads/creatives/storeSpotlight"
+    },
+    {
+      "group": "Sponsored Brands / Ad creatives",
+      "name": "Brand video",
+      "method": "POST",
+      "url": "{{api_url}}/sb/ads/creatives/brandVideo"
+    },
+    {
+      "group": "Sponsored Brands / Ad creatives",
+      "name": "Product collection",
+      "method": "POST",
+      "url": "{{api_url}}/sb/ads/creatives/productCollection"
+    },
+    {
+      "group": "Sponsored Brands / Ad creatives",
+      "name": "Product collection Extended",
+      "method": "POST",
+      "url": "{{api_url}}/sb/ads/creatives/productCollectionExtended"
+    },
+    {
+      "group": "Sponsored Brands / Ad creatives",
+      "name": "Video",
+      "method": "POST",
+      "url": "{{api_url}}/sb/ads/creatives/video"
+    },
+    {
+      "group": "Sponsored Brands / Ad creatives",
+      "name": "List ad creatives",
+      "method": "POST",
+      "url": "{{api_url}}/sb/ads/creatives/list"
+    },
+    {
+      "group": "Sponsored Brands",
+      "name": "Get brands",
+      "method": "GET",
+      "url": "{{api_url}}/brands"
+    },
+    {
+      "group": "Sponsored Brands",
+      "name": "Get landing page ASINS",
+      "method": "GET",
+      "url": "{{api_url}}/pageAsins?pageUrl=https://www.amazon.com/stores/page/XXXXXXXX"
+    },
+    {
+      "group": "Sponsored Display / Campaigns",
+      "name": "Create campaigns",
+      "method": "POST",
+      "url": "{{api_url}}/sd/campaigns"
+    },
+    {
+      "group": "Sponsored Display / Campaigns",
+      "name": "List campaigns",
+      "method": "GET",
+      "url": "{{api_url}}/sd/campaigns"
+    },
+    {
+      "group": "Sponsored Display / Ad groups",
+      "name": "Create ad groups",
+      "method": "POST",
+      "url": "{{api_url}}/sd/adGroups"
+    },
+    {
+      "group": "Sponsored Display / Ad groups",
+      "name": "Get ad groups",
+      "method": "GET",
+      "url": "{{api_url}}/sd/adGroups"
+    },
+    {
+      "group": "Sponsored Display / Product ads",
+      "name": "Create product ads",
+      "method": "POST",
+      "url": "{{api_url}}/sd/productAds"
+    },
+    {
+      "group": "Sponsored Display / Product ads",
+      "name": "Get product ads",
+      "method": "GET",
+      "url": "{{api_url}}/sd/productAds"
+    },
+    {
+      "group": "Sponsored Display / Targeting",
+      "name": "Create targets",
+      "method": "POST",
+      "url": "{{api_url}}/sd/targets"
+    },
+    {
+      "group": "Sponsored Display / Targeting",
+      "name": "Get targets",
+      "method": "GET",
+      "url": "{{api_url}}/sd/targets"
+    },
+    {
+      "group": "Sponsored Display / Targeting",
+      "name": "Audience taxonomy",
+      "method": "POST",
+      "url": "{{api_url}}/audiences/taxonomy/list"
+    },
+    {
+      "group": "Sponsored Display / Targeting",
+      "name": "Audience discovery",
+      "method": "POST",
+      "url": "{{api_url}}/audiences/list"
+    },
+    {
+      "group": "Sponsored Display / Creatives",
+      "name": "Add creatives",
+      "method": "POST",
+      "url": "{{api_url}}/sd/creatives"
+    },
+    {
+      "group": "Sponsored Display / Creatives",
+      "name": "List creatives",
+      "method": "GET",
+      "url": "{{api_url}}/sd/creatives?adGroupIdFilter={{adGroupId}}"
+    },
+    {
+      "group": "Sponsored Display / Creatives",
+      "name": "Update creatives",
+      "method": "PUT",
+      "url": "{{api_url}}/sd/creatives"
+    },
+    {
+      "group": "Sponsored Display / Locations",
+      "name": "Locations",
+      "method": "POST",
+      "url": "{{api_url}}/sd/locations"
+    },
+    {
+      "group": "Sponsored Display / Locations",
+      "name": "Locations",
+      "method": "GET",
+      "url": "{{api_url}}/sd/locations"
+    },
+    {
+      "group": "Stores",
+      "name": "Get stores",
+      "method": "GET",
+      "url": "{{api_url}}/v2/stores"
+    },
+    {
+      "group": "Stores",
+      "name": "Insight metrics",
+      "method": "POST",
+      "url": "{{api_url}}/stores/{{brandEntityId}}/insights"
+    },
+    {
+      "group": "Product metadata",
+      "name": "Get product metadata",
+      "method": "POST",
+      "url": "{{api_url}}/product/metadata"
+    },
+    {
+      "group": "Product metadata",
+      "name": "Get product eligibility",
+      "method": "POST",
+      "url": "{{api_url}}/eligibility/product/list"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Create budget rules",
+      "method": "POST",
+      "url": "{{api_url}}/sp/budgetRules"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Associate budget rules to campaign",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Get recommended events",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/budgetRules/recommendations"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "All budget rules",
+      "method": "GET",
+      "url": "{{api_url}}/sp/budgetRules?pageSize=30"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Update budget rules",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/budgetRules"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Disassociate budget rule from campaign",
+      "method": "DELETE",
+      "url": "{{api_url}}/sp/campaigns/:campaignId/budgetRules/:budgetRuleId"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Campaigns associated with a rule",
+      "method": "GET",
+      "url": "{{api_url}}/sp/budgetRules/:budgetRuleId/campaigns?pageSize=30"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Budget rule by ID",
+      "method": "GET",
+      "url": "{{api_url}}/sp/budgetRules/:budgetRuleId"
+    },
+    {
+      "group": "Budget rules / SP",
+      "name": "Rules associated with a campaign",
+      "method": "GET",
+      "url": "{{api_url}}/sp/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Create budget rules",
+      "method": "POST",
+      "url": "{{api_url}}/sd/budgetRules"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Associate budget rules to campaign",
+      "method": "POST",
+      "url": "{{api_url}}/sd/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "All budget rules",
+      "method": "GET",
+      "url": "{{api_url}}/sd/budgetRules?pageSize=30"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Update budget rules",
+      "method": "PUT",
+      "url": "{{api_url}}/sd/budgetRules"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Disassociate budget rule from campaign",
+      "method": "DELETE",
+      "url": "{{api_url}}/sd/campaigns/:campaignId/budgetRules/:budgetRuleId"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Campaigns associated with a rule",
+      "method": "GET",
+      "url": "{{api_url}}/sd/budgetRules/:budgetRuleId/campaigns?pageSize=30"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Budget rule by ID",
+      "method": "GET",
+      "url": "{{api_url}}/sd/budgetRules/:budgetRuleId"
+    },
+    {
+      "group": "Budget rules / SD",
+      "name": "Rules associated with a campaign",
+      "method": "GET",
+      "url": "{{api_url}}/sd/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Create budget rules",
+      "method": "POST",
+      "url": "{{api_url}}/sb/budgetRules"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Associate budget rules to campaign",
+      "method": "POST",
+      "url": "{{api_url}}/sb/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Get recommended events",
+      "method": "POST",
+      "url": "{{api_url}}/sb/campaigns/budgetRules/recommendations"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "All budget rules",
+      "method": "GET",
+      "url": "{{api_url}}/sb/budgetRules?pageSize=30"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Update budget rules",
+      "method": "PUT",
+      "url": "{{api_url}}/sp/budgetRules"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Disassociate budget rule from campaign",
+      "method": "DELETE",
+      "url": "{{api_url}}/sb/campaigns/:campaignId/budgetRules/:budgetRuleId"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Campaigns associated with a rule",
+      "method": "GET",
+      "url": "{{api_url}}/sb/budgetRules/:budgetRuleId/campaigns?pageSize=30"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Budget rule by ID",
+      "method": "GET",
+      "url": "{{api_url}}/sb/budgetRules/:budgetRuleId"
+    },
+    {
+      "group": "Budget rules / SB",
+      "name": "Rules associated with a campaign",
+      "method": "GET",
+      "url": "{{api_url}}/sb/campaigns/:campaignId/budgetRules"
+    },
+    {
+      "group": "Budget usage",
+      "name": "Sponsored Products",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/budget/usage"
+    },
+    {
+      "group": "Budget usage",
+      "name": "Sponsored Brands",
+      "method": "POST",
+      "url": "{{api_url}}/sp/campaigns/budget/usage"
+    },
+    {
+      "group": "Budget usage",
+      "name": "Sponsored Display",
+      "method": "POST",
+      "url": "{{api_url}}/sd/campaigns/budget/usage"
+    },
+    {
+      "group": "Creative asset library",
+      "name": "Create URL",
+      "method": "POST",
+      "url": "{{api_url}}/assets/upload"
+    },
+    {
+      "group": "Creative asset library",
+      "name": "Upload file",
+      "method": "PUT",
+      "url": "{{url}}"
+    },
+    {
+      "group": "Creative asset library",
+      "name": "Register asset",
+      "method": "POST",
+      "url": "{{api_url}}/assets/register"
+    },
+    {
+      "group": "Creative asset library",
+      "name": "Assets",
+      "method": "GET",
+      "url": "{{api_url}}/assets?assetId={{assetId}}"
+    },
+    {
+      "group": "Creative asset library",
+      "name": "Assets search",
+      "method": "POST",
+      "url": "{{api_url}}/assets/search"
+    },
+    {
+      "group": "Locations",
+      "name": "Browse locations",
+      "method": "POST",
+      "url": "{{api_url}}/locations/list"
+    },
+    {
+      "group": "Exports",
+      "name": "Request campaign export",
+      "method": "POST",
+      "url": "{{api_url}}/campaigns/export"
+    },
+    {
+      "group": "Exports",
+      "name": "Request ad group export",
+      "method": "POST",
+      "url": "{{api_url}}/adGroups/export"
+    },
+    {
+      "group": "Exports",
+      "name": "Request target export",
+      "method": "POST",
+      "url": "{{api_url}}/targets/export"
+    },
+    {
+      "group": "Exports",
+      "name": "Request ad export",
+      "method": "POST",
+      "url": "{{api_url}}/targets/export"
+    },
+    {
+      "group": "Exports",
+      "name": "Exports status",
+      "method": "GET",
+      "url": "{{api_url}}/exports/{{exportId}}"
+    },
+    {
+      "group": "Sponsored TV / Campaign",
+      "name": "Create Campaign",
+      "method": "POST",
+      "url": "{{api_url}}/st/campaigns"
+    },
+    {
+      "group": "Sponsored TV / Campaign",
+      "name": "List Campaign",
+      "method": "POST",
+      "url": "{{api_url}}/st/campaigns/list"
+    },
+    {
+      "group": "Sponsored TV / Campaign",
+      "name": "Delete Campaign",
+      "method": "POST",
+      "url": "{{api_url}}/st/campaigns/delete"
+    },
+    {
+      "group": "Sponsored TV / Campaign",
+      "name": "Update Campaign",
+      "method": "PUT",
+      "url": "{{api_url}}/st/campaigns"
+    },
+    {
+      "group": "Sponsored TV / AdGroup",
+      "name": "Create AdGroup",
+      "method": "POST",
+      "url": "{{api_url}}/st/adGroups"
+    },
+    {
+      "group": "Sponsored TV / AdGroup",
+      "name": "List AdGroup",
+      "method": "POST",
+      "url": "{{api_url}}/st/adGroups/list"
+    },
+    {
+      "group": "Sponsored TV / AdGroup",
+      "name": "Update AdGroup",
+      "method": "PUT",
+      "url": "{{api_url}}/st/adGroups"
+    },
+    {
+      "group": "Sponsored TV / AdGroup",
+      "name": "Delete AdGroup",
+      "method": "POST",
+      "url": "{{api_url}}/st/adGroups/delete"
+    },
+    {
+      "group": "Sponsored TV / Ad",
+      "name": "Create Ad",
+      "method": "POST",
+      "url": "{{api_url}}/st/ads"
+    },
+    {
+      "group": "Sponsored TV / Ad",
+      "name": "List Ad",
+      "method": "POST",
+      "url": "{{api_url}}/st/ads/list"
+    },
+    {
+      "group": "Sponsored TV / Ad",
+      "name": "Delete Ad",
+      "method": "POST",
+      "url": "{{api_url}}/st/ads/delete"
+    },
+    {
+      "group": "Sponsored TV / Ad",
+      "name": "Update Ad",
+      "method": "PUT",
+      "url": "{{api_url}}/st/ads"
+    },
+    {
+      "group": "Sponsored TV / Creatives",
+      "name": "Create Creatives",
+      "method": "POST",
+      "url": "{{api_url}}/st/creatives"
+    },
+    {
+      "group": "Sponsored TV / Creatives",
+      "name": "List Creatives",
+      "method": "POST",
+      "url": "{{api_url}}/st/creatives/list"
+    },
+    {
+      "group": "Sponsored TV / Creatives",
+      "name": "List Creatives Moderation",
+      "method": "POST",
+      "url": "{{api_url}}/st/creatives/moderations/list"
+    },
+    {
+      "group": "Sponsored TV / Creatives",
+      "name": "List Creatives Moderations Policy Violations",
+      "method": "POST",
+      "url": "{{api_url}}/st/creatives/moderations/policyViolations/list"
+    },
+    {
+      "group": "Sponsored TV / Creatives",
+      "name": "Preview Creatives",
+      "method": "POST",
+      "url": "{{api_url}}/st/creatives/preview"
+    },
+    {
+      "group": "Amazon DSP / Persona builder",
+      "name": "Banded sizes",
+      "method": "POST",
+      "url": "{{api_url}}/insights/bandedSize?advertiserId=1111111111"
+    },
+    {
+      "group": "Amazon DSP / Persona builder",
+      "name": "Demographics",
+      "method": "POST",
+      "url": "{{api_url}}/insights/demographics?advertiserId=11111111"
+    },
+    {
+      "group": "Amazon DSP / Persona builder",
+      "name": "Prime Video",
+      "method": "POST",
+      "url": "{{api_url}}/insights/primeVideo?advertiserId=111111111"
+    },
+    {
+      "group": "Amazon DSP / Persona builder",
+      "name": "Top categories purchased",
+      "method": "POST",
+      "url": "{{api_url}}/insights/topCategoriesPurchased?advertiserId=11111111"
+    },
+    {
+      "group": "Amazon DSP / Persona builder",
+      "name": "Top overlapping audiences",
+      "method": "POST",
+      "url": "{{api_url}}/insights/topOverlappingAudiences?advertiserId=1111111"
+    },
+    {
+      "group": "Partner opportunities",
+      "name": "List opportunities",
+      "method": "GET",
+      "url": "https://advertising-api.amazon.com/partnerOpportunities?maxResults=10&locale=en_US"
+    },
+    {
+      "group": "Partner opportunities",
+      "name": "Get opportunity file",
+      "method": "GET",
+      "url": "https://advertising-api.amazon.com/partnerOpportunities/:opportunity_id/file"
+    }
+  ],
+  "environmentVariables": [
+    {
+      "key": "client_id",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "client_secret",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "permission_scope",
+      "enabled": true,
+      "hasValue": true
+    },
+    {
+      "key": "redirect_uri",
+      "enabled": true,
+      "hasValue": true
+    },
+    {
+      "key": "access_token",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "refresh_token",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "token_expires_at",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "profileId",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "auth_grant_url",
+      "enabled": true,
+      "hasValue": true
+    },
+    {
+      "key": "token_url",
+      "enabled": true,
+      "hasValue": true
+    },
+    {
+      "key": "api_url",
+      "enabled": true,
+      "hasValue": true
+    },
+    {
+      "key": "dspAccountId",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "manager_account_id",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "reportId",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "campaignId",
+      "enabled": true,
+      "hasValue": false
+    },
+    {
+      "key": "adId",
+      "enabled": true,
+      "hasValue": false
+    }
+  ],
+  "securityNote": "Environment variable values intentionally omitted from this manifest."
+}
