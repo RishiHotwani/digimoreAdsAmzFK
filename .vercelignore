@@ -9,3 +9,13 @@ postman
 .postman
 tests
 0
+.claude
+.agents
+.mcp.json
+.neon
+skills-lock.json
+*.csv
+*.xlsx
+*.pdf
+*.dump
+*.log

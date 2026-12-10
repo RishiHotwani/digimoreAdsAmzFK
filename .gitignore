@@ -47,3 +47,12 @@ desktop.ini
 # One-off API probes and their notes (contain account IDs and spend figures)
 scripts/probe-*.ts
 docs/API-VALIDATION.md
+.neon
+
+# Local agent tooling
+.mcp.json
+skills-lock.json
+.agents/
+
+.vercel
+.env*
