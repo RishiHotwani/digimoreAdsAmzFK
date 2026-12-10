@@ -1,0 +1,3 @@
+# scripts/migrate.ts checksums these files, so their line endings must match what was recorded when first applied.
+migrations/*.sql text eol=lf
+migrations/001_reporting.sql text eol=crlf

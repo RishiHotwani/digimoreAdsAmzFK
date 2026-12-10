@@ -1,8 +1,49 @@
+# Dependencies
 node_modules/
+
+# Build output and caches
 dist/
+coverage/
+*.tsbuildinfo
+.vite/
+
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
-coverage/
+*.pem
+*.key
+
+# Logs
 *.log
+npm-debug.log*
+
+# Business data and database copies (never commit)
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.dump
+*.sql.gz
+
+# Local tool folders
+.vercel/
+.postman/
+postman/
+.claude/
+.vscode/
+.idea/
+
+# OS and editor junk
 .DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Stray shell-redirect file
+/0
+
+# One-off API probes and their notes (contain account IDs and spend figures)
+scripts/probe-*.ts
+docs/API-VALIDATION.md

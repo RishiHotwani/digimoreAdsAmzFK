@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "description": "Backend integration for Amazon Ads API",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "build": "tsc -p tsconfig.json",
@@ -10,25 +13,37 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "verify:credentials": "tsx scripts/verify-credentials.ts"
+    "verify:credentials": "tsx scripts/verify-credentials.ts",
+    "migrate": "tsx scripts/migrate.ts",
+    "sync:reports": "tsx scripts/sync-reports.ts",
+    "sync:snapshots": "tsx scripts/sync-snapshots.ts",
+    "worker": "tsx scripts/worker.ts",
+    "sync:due": "tsx scripts/sync-due.ts",
+    "user": "tsx scripts/user.ts",
+    "import:asp": "tsx scripts/import-asp.ts"
   },
   "dependencies": {
     "cors": "^2.8.5",
+    "csv-parse": "^7.0.3",
     "dotenv": "^16.4.7",
-    "express": "^4.21.2",
+    "exceljs": "^4.4.0",
+    "express": "^4.22.3",
     "helmet": "^8.0.0",
+    "multer": "^2.5.0",
+    "pg": "^8.13.1",
     "pino": "^9.6.0",
     "pino-http": "^10.4.0",
-    "zod": "^3.24.2",
-    "pg": "^8.13.1"
+    "unpdf": "^3.0.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.0",
+    "@types/multer": "^2.3.0",
     "@types/node": "^22.13.4",
+    "@types/pg": "^8.11.11",
     "tsx": "^4.19.3",
     "typescript": "^5.7.3",
-    "vitest": "^3.0.5",
-    "@types/pg": "^8.11.11"
+    "vitest": "^3.0.5"
   }
 }
